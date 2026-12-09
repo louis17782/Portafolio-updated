@@ -49,7 +49,7 @@ const projects = [
   },
   {
     number: "04",
-    title: "Para tu caballoo",
+    title: "Para tu caballo",
     type: "E-commerce - Equino",
     description: "Una tienda especializada en productos, equipo y cuidado para caballos con pasarelas de pagos.",
     metric: "Venezuela",
